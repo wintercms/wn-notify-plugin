@@ -16,3 +16,5 @@
 "2.1.1":
     - Fixed notification rules failing to load when the plugin's database tables have not been migrated yet.
     - Relaxed the `winter/wn-backend-module` constraint and dropped the redundant `php` requirement.
+"2.1.2":
+    - Allow composer/installers ^2.4, which fixes the GHSA-cq4x-wmwc-7frq path traversal advisory that makes Composer block the 1.x versions.
